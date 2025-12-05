@@ -1,0 +1,134 @@
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: #000000; 
+    color: #ffffff; 
+  }
+ 
+  .nav-header {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    background-color: rgba(0,0,0,0.95);
+    backdrop-filter: blur(10px);
+    z-index: 100;
+    border-bottom: 1px solid rgba(255,73,219,0.2);
+  }
+  
+  .nav-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .logo {
+    color: #ff49db; 
+    font-size: 24px;
+    font-weight: 600;
+  }
+  
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+  }
+  
+  .nav-links a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 16px;
+    position: relative;
+    transition: color 0.3s ease;
+  }
+  
+  .nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 0%;
+    height: 2px;
+    background-color: #ff49db; 
+    transition: width 0.3s ease;
+  }
+  
+  .nav-links a:hover {
+    color: #ff49db;
+  }
+  
+  .nav-links a:hover::after {
+    width: 100%;
+  }
+  
+  
+  .hero {
+    padding-top: 120px; 
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+  }
+  
+  .hero-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  
+  .intro {
+    color: #ff49db; 
+    font-size: 18px;
+    margin-bottom: 20px;
+  }
+  
+  .name {
+    font-size: 60px;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0 0 10px;
+  }
+  
+  .subtitle {
+    font-size: 50px;
+    font-weight: 700;
+    color: #ff49db; 
+    margin: 0 0 25px;
+  }
+  
+  .description {
+    max-width: 600px;
+    line-height: 1.6;
+    color: #cccccc;
+    margin-bottom: 40px;
+  }
+  
+  .cta {
+    display: inline-block;
+    border: 1px solid #ff49db;
+    color: #ff49db;
+    padding: 12px 28px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.25s ease;
+  }
+  
+  .cta:hover {
+    background-color: rgba(255, 73, 219, 0.1);
+  }
+  
+  
+  @media (max-width: 768px) {
+    .name {
+      font-size: 45px;
+    }
+    .subtitle {
+      font-size: 36px;
+    }
+    .nav-links {
+      gap: 20px;
+    }
+  }
+  
